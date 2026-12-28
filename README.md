@@ -68,4 +68,12 @@ The ecosystem is built around the idea that specialized engineering domains can 
 
 ---
 
+## Connect with NEXUS SYNDICATE
+
+Explore our ecosystem, projects, and professional activities.
+
+[Official Contact Hub](https://goodwin-nexussyndicate.mssg.me/)
+
+---
+
 *Public information is intentionally selective. Repository documentation provides additional context where disclosure is appropriate.*
